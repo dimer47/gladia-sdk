@@ -6,6 +6,7 @@
   `TranscriptionResult.pii_redaction`: when `pii_redaction` is enabled, it reports whether the
   redaction succeeded. When `success` is `false`, `transcription` holds the unredacted text. Its
   type is exported as `AddonPiiRedactionDTO`.
+- Update development dependencies (cross-spawn, minimatch) to clear npm audit advisories.
 
 ## 2.2.0
 
