@@ -16,6 +16,11 @@ export type SentencesDTO = S['SentencesDTO'];
 export type DiarizationDTO = S['DiarizationDTO'];
 export type DisplayModeDTO = S['DisplayModeDTO'];
 /**
+ * Outcome of PII redaction. When `success` is `true`, the redacted text is in `transcription`;
+ * when it is `false`, `transcription` holds the unredacted text. `results` is always `null`.
+ */
+export type AddonPiiRedactionDTO = S['PiiRedactionDTO'];
+/**
  * @deprecated Gladia decommissioned structured data extraction; the API no longer returns it.
  * Use Audio to LLM instead.
  */

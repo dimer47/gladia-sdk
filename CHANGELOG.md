@@ -1,5 +1,12 @@
 # Changelog
 
+## Unreleased
+
+- Synchronize the vendored OpenAPI contract with Gladia's current document, which adds
+  `TranscriptionResult.pii_redaction`: when `pii_redaction` is enabled, it reports whether the
+  redaction succeeded. When `success` is `false`, `transcription` holds the unredacted text. Its
+  type is exported as `AddonPiiRedactionDTO`.
+
 ## 2.2.0
 
 - Synchronize the vendored OpenAPI and AsyncAPI contracts with Gladia's current documents.

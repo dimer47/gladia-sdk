@@ -1353,6 +1353,18 @@ export interface components {
             /** @description If `display_mode` has been enabled, proposes an alternative display output. */
             results: string[] | null;
         };
+        PiiRedactionDTO: {
+            /** @description The audio intelligence model succeeded to get a valid output */
+            success: boolean;
+            /** @description The audio intelligence model returned an empty value */
+            is_empty: boolean;
+            /** @description Time audio intelligence model took to complete the task */
+            exec_time: number;
+            /** @description `null` if `success` is `true`. Contains the error details of the failed model */
+            error: components["schemas"]["AddonErrorDTO"] | null;
+            /** @description Always `null`: when `success` is `true`, the redacted text is in `transcription` */
+            results: string | null;
+        };
         DiarizationDTO: {
             /** @description The audio intelligence model succeeded to get a valid output */
             success: boolean;
@@ -1389,6 +1401,8 @@ export interface components {
             sentences?: components["schemas"]["SentencesDTO"];
             /** @description If `display_mode` has been enabled, the output will be reordered, creating new utterances when speakers overlapped */
             display_mode?: components["schemas"]["DisplayModeDTO"];
+            /** @description If `pii_redaction` has been enabled, whether the redaction succeeded. When `success` is `false`, `transcription` holds the text unredacted */
+            pii_redaction?: components["schemas"]["PiiRedactionDTO"];
             /** @description If `diarization` has been requested and an error has occurred, the result will appear here */
             diarization?: components["schemas"]["DiarizationDTO"];
             /**

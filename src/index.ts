@@ -131,6 +131,7 @@ export type {
   AddonNerDTO,
   AudioToLlmResultEntry,
   AddonAudioToLlmDTO,
+  AddonPiiRedactionDTO,
 } from './types/index.js';
 
 // ── Utils ────────────────────────────────────────────────
