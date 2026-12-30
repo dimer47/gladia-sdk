@@ -1,6 +1,6 @@
 # Changelog
 
-## Unreleased
+## 2.2.1
 
 - Synchronize the vendored OpenAPI contract with Gladia's current document, which adds
   `TranscriptionResult.pii_redaction`: when `pii_redaction` is enabled, it reports whether the
